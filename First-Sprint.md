@@ -7,7 +7,7 @@
 | Balma |  Full stack Developer |  
 | Josep |  Scrum Master |  
 
-
+*Here you need to include a picture of the Spring Planning in the model Kanban*
 
 ## Spring Planing Overview
 
