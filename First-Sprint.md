@@ -5,7 +5,7 @@
 | Sara | Full stack Developer |   
 | Anna |  Full stack Developer |  
 | Balma |  Full stack Developer |  
-| Josep |  Scrum Master |  
+| Josep |  Scrum Master & Full stack Developer |  
 
 *Here you need to include a picture of the Spring Planning in the model Kanban*
 
@@ -15,7 +15,7 @@
 |---|---|
 | Josep | Architecture |   
 | Josep |  DB Design |  
-| Balma |  Django Structure |  
+| Balma & Josep |  Django Structure |  
 | All |  Writer flow |  
 | All |  Writer flow |  
 | Anna and Sara |  Functional Prototype |  
