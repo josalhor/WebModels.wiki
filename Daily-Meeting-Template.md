@@ -10,7 +10,7 @@
 ## Problems/Difficulties
 | Problem  | Task  | Owner | Description |
 |---|---|---|---|
-| _P1_ | _General Structure_ | _Joseep_ | _Decide on DB schema, dependencies and templates_ |
+| _P1_ | _General Structure_ | _Josep_ | _Decide on DB schema, dependencies and templates_ |
 
 
 ## Actions
