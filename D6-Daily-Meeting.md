@@ -10,7 +10,7 @@
 ## Actions
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
-| I | Final cleanup and pre-review before client presentation | _All_ | 21-5-10 |
+| I | Internal cleanup and task classification | _All_ | 21-5-10 |
 
 T: Task
 D: Decision
