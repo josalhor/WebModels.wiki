@@ -1,4 +1,4 @@
-# Daily Meeting: 21-5-10
+# Daily Meeting: 9-5-10
 
 | Assistant  | Role  |  
 |---|---|
@@ -10,7 +10,7 @@
 ## Actions
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
-| I | Internal cleanup and task classification | _All_ | 21-5-10 |
+| I | Internal cleanup and task classification | _All_ | 9-5-10 |
 
 T: Task
 D: Decision
