@@ -11,6 +11,8 @@
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
 | I | Internal cleanup and task classification | _All_ | 9-5-10 |
+| T | Refactor and reduce technical debt of the project | _All_ | 9-5-10 |
+
 
 T: Task
 D: Decision
