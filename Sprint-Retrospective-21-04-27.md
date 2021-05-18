@@ -30,7 +30,7 @@
 
 | Assistant  | Role  |  
 |---|---|
-| Sara | Full stack Developer |   
+| Sara | Full stack Developer & Product Owner  |   
 | Anna |  Full stack Developer |  
-| Balma |  Full stack Developer & Product Owner |  
+| Balma |  Full stack Developer |  
 | Josep |  Scrum Master & Full stack Developer |  
