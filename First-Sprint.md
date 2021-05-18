@@ -9,6 +9,8 @@
 
 *Here you need to include a picture of the Spring Planning in the model Kanban*
 
+![](https://i.imgur.com/9YxxFaK.png)
+
 ## Spring Planing Overview
 
 | Team Member  | Overall Task Desription  |  
