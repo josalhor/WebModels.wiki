@@ -7,6 +7,8 @@
 | Balma |  Full stack Developer |  
 | Josep |  Scrum Master & Full stack Developer |  
 
+![](https://i.imgur.com/sjOt3Ai.png)
+
 ## Spring Planing Overview
 
 | Team Member  | Overall Task Desription  |  
