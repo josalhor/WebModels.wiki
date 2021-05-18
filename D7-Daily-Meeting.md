@@ -11,6 +11,8 @@
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
 | I | All workflow completed. Daily meeting to revise work and apply fixes | _All_ | 13-5-10 |
+| T | Publication workflow implementation| _Balma_ | 13-5-10 |
+| T | Designer workflow implementation | _Anna_ | 13-5-10 |
 
 T: Task
 D: Decision
