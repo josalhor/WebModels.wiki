@@ -23,7 +23,7 @@
 |---|---|
 | Action 1  |  Map out a structured, discussed and cohesive plan for the tasks to be done |   
 | Action 2 | Setup a common naming convetions for the business domain names |  
-| Action 3 |     |
+| Action 3 |  Define new branches for each type of workflow and work with them separately and consistently  |
 | Action 4 |   As soon as the need of a task to be done is detected or exposed, a responsible should be clearly assign.  |
 
 ## Next Sprint Team Organization
