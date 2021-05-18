@@ -27,8 +27,6 @@ We should try to keep better consistency.
 
 ## Client Improvements 
 
-For the conclusions we need to reflect improvement points reflected by our customer. 
+No comments given
 
-| Client Improvement  | Description |  
-|---|---|
-| ? | ? |  
+ 
