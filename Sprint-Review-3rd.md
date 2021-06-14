@@ -26,6 +26,6 @@ We should try to not rush things at the end (a little bit difficult with exams).
 
 ## Client Improvements 
 
-No comments given
+Miedo -> Terror
 
  
